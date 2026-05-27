@@ -1,0 +1,6 @@
+{
+  "name": "Framer Design Marketing Site",
+  "description": "A premium, confident dark-canvas design marketing site with interactive site-builder mockup, templates showcases, dynamic pricing tier calculator, and detailed comparison index.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
